@@ -1,0 +1,34 @@
+Question 1
+The CEO of the retail store is interested to view the time series of the revenue data for the year 2011 only. He would like to view granular data by looking into revenue for each month. The CEO is interested in viewing the seasonal trends and wants to dig deeper into why these trends occur. This analysis will be helpful for the CEO to forecast for the next year.
+
+Insights:
+The time series analysis of 2011 revenue clearly shows strong seasonal trends. For the first eight months, revenue remains relatively stable, averaging around $685k per month. However, from September onwards, there is a sharp increase in sales. Revenue jumps by 40% in September compared to the previous month, continues to rise in October, and reaches its peak in November at approximately $1.5 million. This confirms that Q4 is the strongest sales period of the year. The reason behind this seasonal peak is likely linked to holiday shopping, year-end sales, and gift-related purchases. This pattern suggests that promotional campaigns, inventory planning, and staffing should be heavily focused during Q4 to maximize profitability in the following years.
+
+---
+
+Question 2
+The CMO is interested in viewing the top 10 countries which are generating the highest revenue. Additionally, the CMO is also interested in viewing the quantity sold along with the revenue generated. The CMO does not want to have the United Kingdom in this visual.
+
+Insights:
+When excluding the United Kingdom, the analysis shows that the Netherlands, Ireland, Germany, and France stand out among the top 10 countries in terms of both revenue generated and quantity sold. These countries display not only strong purchase volumes but also consistent revenue growth, making them lucrative markets to focus on. The revenue contribution from these top-performing countries indicates that there is a significant customer base already established outside the UK. Strengthening marketing, local partnerships, and logistics in these regions would help the business capture more of these opportunities. This analysis highlights where demand is already proven, ensuring that expansion strategies are focused on the right markets.
+
+---
+
+Question 3
+The CMO of the online retail store wants to view the information on the top 10 customers by revenue. He is interested in a visual that shows the greatest revenue generating customer at the start and gradually declines to the lower revenue generating customers. The CMO wants to target the higher revenue generating customers and ensure that they remain satisfied with their products.
+
+Insights:
+The analysis of the top 10 customers reveals that revenue is evenly spread across this group. The customer generating the highest revenue contributes only 17% more than the second highest, indicating that there is no heavy reliance on a single client. This is a strong position for the business, as it reduces risk associated with customer dependency. The CMO can leverage this insight to strengthen customer loyalty programs and provide tailored services to high-value clients. Since the revenue difference is not extreme, retaining all top customers will help ensure steady and sustainable revenue growth, while also leaving room to nurture medium-level customers into higher-value ones.
+
+---
+
+Question 4
+The CEO is looking to gain insights on the demand for their products. He wants to look at all countries and see which regions have the greatest demand for their products. Once the CEO gets an idea of the regions that have high demand, he will initiate an expansion strategy which will allow the company to target these areas and generate more business from these regions. He wants to view the entire data on a single view without the need to scroll or hover over the data points to identify the demand. There is no need to show data for the United Kingdom as the CEO is more interested in viewing the countries that have expansion opportunities.
+
+Insights:
+The demand analysis by country shows that European regions dominate in terms of product demand. The Netherlands, Ireland, Germany, France, and Australia emerge as the strongest performers when it comes to customer base size and average order quantity. These countries represent highly engaged markets where the company can scale up operations and marketing efforts. However, there are notable gaps — the Americas, Asia, and Africa currently show little to no demand. This reveals untapped potential, particularly in markets like North America and parts of Asia, where consumer spending trends for retail goods are already high. By focusing expansion strategies on these under-penetrated regions while reinforcing strongholds in Europe, the business has the potential to significantly boost revenue and diversify its global presence.
+
+---
+
+Conclusion
+From the overall analysis, it is clear that Q4 seasonality drives the business’s peak performance, Europe outside the UK provides strong and immediate growth opportunities, and the customer base is well-diversified with no over-reliance on a single buyer. Looking ahead, the business should plan its promotions and inventory for Q4, strengthen European markets like the Netherlands, Ireland, Germany, and France, and strategically expand into untapped regions such as the Americas and Asia. This approach will ensure sustainable revenue growth and global market expansion.
